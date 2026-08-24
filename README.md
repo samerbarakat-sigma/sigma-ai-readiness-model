@@ -40,7 +40,7 @@ Most published AI governance frameworks (ISO 42001, NIST AI RMF, OECD principles
 
 Yes. The **Sigma AI Government Readiness Framework (Sigma-GRF)** is a government-specific adaptation, published as an open-access paper on Zenodo:
 
-📄 **DOI:** [10.5281/zenodo.21908962](https://doi.org/10.5281/zenodo.21908962)
+📄 **DOI:** [10.5281/zenodo.21959838](https://doi.org/10.5281/zenodo.21959838)
 
 Sigma-GRF restructures the original five dimensions into five government-oriented pillars — AI Strategy & Leadership, AI Governance & Accountability, People & AI Capability, Data & Technology Readiness, and Ethics, Risk & Compliance — addressing public-sector-specific concerns such as procurement and vendor governance, public transparency and explainability, and cross-agency data sovereignty. It retains the same 0–4 maturity scale and Absent-to-Leading banding, and produces a standard output sequence: **Government AI Readiness Score → Maturity Level → Governance Gaps → Priority Actions → AI Governance Roadmap**.
 
@@ -79,10 +79,11 @@ If referencing this framework, please cite:
 
 ```
 Barakat, S. (2026). The Sigma AI Government Readiness Framework: A Five-Pillar
-Maturity Model for Public-Sector AI Governance. Zenodo.
-https://doi.org/10.5281/zenodo.21908962
+Maturity Model for Public-Sector AI Governance (Version 3). Zenodo.
+https://doi.org/10.5281/zenodo.21959838
 ```
 
 ## License
 
 The written summaries in this repository are provided for informational and citation purposes. The Sigma AI Readiness Model, its methodology, and the Sigma platform ecosystem are the original intellectual property of Prof. Samer Barakat. See [sigma-ai-consulting.com](https://sigma-ai-consulting.com) for full terms.
+
