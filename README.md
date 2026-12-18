@@ -8,7 +8,7 @@ Created by **Prof. Samer Barakat** ([ORCID 0000-0002-1475-9259](https://orcid.or
 [![Model: CC BY 4.0](https://img.shields.io/badge/model-CC%20BY%204.0-lightgrey)](LICENSE-MODEL.md)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
 <!-- After the first Zenodo release, add the DOI badge here:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25390278.svg)](https://doi.org/10.5281/zenodo.25390278)
 
 ---
 
