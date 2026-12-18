@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use the Sigma AI Readiness Model, please cite the paper below."
 title: "Sigma AI Readiness Model"
 version: 1.0.0
+doi: 10.5281/zenodo.25390278
 date-released: 2026-12-18
 type: software
 authors:
