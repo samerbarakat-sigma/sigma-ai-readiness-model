@@ -1,0 +1,825 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/samerbarakat-sigma/sigma-ai-readiness-model/schema/scores.schema.json",
+  "title": "Sigma AI Readiness Model \u2014 assessment scores",
+  "description": "Scores 0-4 per sub-dimension (D1.1-D5.5). Omit, or set to null, any sub-dimension that was not assessed; do not score it 0.",
+  "type": "object",
+  "properties": {
+    "organization": {
+      "type": "string"
+    },
+    "assessed_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "scores": {
+      "type": "object",
+      "properties": {
+        "D1.1": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D1.2": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D1.3": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D1.4": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D1.5": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D2.1": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D2.2": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D2.3": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D2.4": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D2.5": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D3.1": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D3.2": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D3.3": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D3.4": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D3.5": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D4.1": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D4.2": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D4.3": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D4.4": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D4.5": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D5.1": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D5.2": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D5.3": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D5.4": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "D5.5": {
+          "oneOf": [
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "scores"
+  ]
+}

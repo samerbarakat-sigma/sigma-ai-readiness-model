@@ -1,0 +1,107 @@
+{
+  "_comment": "Fictional organization for illustration only. A plain integer is fine; the object form carries an evidence note. Omit any sub-dimension that was not assessed rather than scoring it 0.",
+  "organization": "Example Organization (fictional)",
+  "assessed_on": "2026-12-01",
+  "scores": {
+    "D1.1": {
+      "score": 3,
+      "evidence": "AI strategy approved by board, Mar 2026; aligned to national AI strategy pillars"
+    },
+    "D1.2": {
+      "score": 3,
+      "evidence": "CDO holds AI accountability in role description; AI standing item on ExCo agenda"
+    },
+    "D1.3": {
+      "score": 2,
+      "evidence": "Use-case register maintained; prioritization by leadership judgment, no documented criteria"
+    },
+    "D1.4": {
+      "score": 2,
+      "evidence": "Case-by-case approval; no recurring AI budget line"
+    },
+    "D1.5": {
+      "score": 1,
+      "evidence": "Benefits described qualitatively in post-project reviews"
+    },
+    "D2.1": {
+      "score": 2,
+      "evidence": "AI working group meets monthly; advisory only, no documented decision rights"
+    },
+    "D2.2": {
+      "score": 2,
+      "evidence": "GenAI acceptable-use guidance circulated Jan 2026; not formally approved, adherence voluntary"
+    },
+    "D2.3": {
+      "score": 1,
+      "evidence": "Ethics principles published on intranet; no mapping to testable requirements"
+    },
+    "D2.4": {
+      "score": 1,
+      "evidence": "AI risks captured in general project risk logs; no AI-specific tiering scheme"
+    },
+    "D2.5": {
+      "score": 2,
+      "evidence": "External counsel reviewed PDPL applicability 2025; control mapping incomplete"
+    },
+    "D3.1": {
+      "score": 2,
+      "evidence": "Awareness webinars offered, voluntary; ~30% attendance, no assessment"
+    },
+    "D3.2": {
+      "score": 1,
+      "evidence": "Two data scientists; model development dependent on single vendor"
+    },
+    "D3.3": {
+      "score": 2,
+      "evidence": "Accountability defined for flagship system only"
+    },
+    "D3.4": {
+      "score": 2,
+      "evidence": "Comms accompanied rollout; adoption tracked informally"
+    },
+    "D3.5": {
+      "score": 1,
+      "evidence": "Arabic capability assumed from vendor claims; no acceptance testing"
+    },
+    "D4.1": {
+      "score": 2,
+      "evidence": "Data owners assigned for core domains; lineage to models undocumented"
+    },
+    "D4.2": {
+      "score": 3,
+      "evidence": "DPIAs completed for all personal-data AI systems; residency architecture documented"
+    },
+    "D4.3": {
+      "score": 2,
+      "evidence": "Preferred cloud platform identified; teams deviate without review"
+    },
+    "D4.4": {
+      "score": 1,
+      "evidence": "General infosec controls applied; no AI-specific threat modelling"
+    },
+    "D4.5": {
+      "score": 1,
+      "evidence": "Standard procurement process; no AI-specific due diligence criteria"
+    },
+    "D5.1": {
+      "score": 2,
+      "evidence": "Release process exists; model and prompt versioning inconsistent across teams"
+    },
+    "D5.2": {
+      "score": 1,
+      "evidence": "Availability monitored; output quality reviewed ad hoc on complaint"
+    },
+    "D5.3": {
+      "score": 1,
+      "evidence": "AI issues routed through general IT service desk"
+    },
+    "D5.4": {
+      "score": 1,
+      "evidence": "Documentation produced at delivery where teams saw value; currency unverified"
+    },
+    "D5.5": {
+      "score": 1,
+      "evidence": "AI costs absorbed in general cloud spend; no per-system tracking"
+    }
+  }
+}

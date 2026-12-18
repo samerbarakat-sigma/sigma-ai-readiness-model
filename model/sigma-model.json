@@ -1,0 +1,237 @@
+{
+  "name": "Sigma AI Readiness Model",
+  "version": "1.0.0",
+  "author": {
+    "name": "Samer Barakat",
+    "orcid": "https://orcid.org/0000-0002-1475-9259",
+    "affiliation": "Sigma AI Consulting; Applied Science Private University, Amman, Jordan"
+  },
+  "reference": {
+    "title": "The Sigma AI Readiness Model: A Circular Flow Framework for Organizational AI Transformation",
+    "doi": "10.2139/ssrn.6265058",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6265058"
+  },
+  "homepage": "https://sigma-ai-consulting.com",
+  "license": "CC-BY-4.0",
+  "scale": {
+    "min": 0,
+    "max": 4,
+    "levels": [
+      {
+        "score": 0,
+        "name": "Absent",
+        "meaning": "The capability does not exist in any recognizable form."
+      },
+      {
+        "score": 1,
+        "name": "Foundational",
+        "meaning": "Isolated, informal and dependent on individuals."
+      },
+      {
+        "score": 2,
+        "name": "Developing",
+        "meaning": "Documented in parts, applied inconsistently."
+      },
+      {
+        "score": 3,
+        "name": "Established",
+        "meaning": "Standardized, resourced and routinely applied."
+      },
+      {
+        "score": 4,
+        "name": "Leading",
+        "meaning": "Measured, continuously improved and externally demonstrable."
+      }
+    ]
+  },
+  "bands": [
+    {
+      "name": "Absent",
+      "min": 0.0
+    },
+    {
+      "name": "Foundational",
+      "min": 0.5
+    },
+    {
+      "name": "Developing",
+      "min": 1.5
+    },
+    {
+      "name": "Established",
+      "min": 2.5
+    },
+    {
+      "name": "Leading",
+      "min": 3.5
+    }
+  ],
+  "readiness_index": "round(weighted_score / 4 * 100)",
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "Strategy & Leadership",
+      "weight": 0.25,
+      "core_question": "Does AI have direction, ownership and funding?",
+      "sub_dimensions": [
+        {
+          "id": "D1.1",
+          "name": "AI vision and business-case linkage",
+          "description": "Whether AI direction is tied to stated organizational objectives, and in the public sector or regulated industries, to the national AI strategy."
+        },
+        {
+          "id": "D1.2",
+          "name": "Executive sponsorship and board-level ownership",
+          "description": "Whether a named senior accountable owner exists, with standing visibility at board or executive committee level."
+        },
+        {
+          "id": "D1.3",
+          "name": "Portfolio prioritization and use-case pipeline",
+          "description": "Whether AI opportunities are identified, triaged, and sequenced through a repeatable process rather than arriving ad hoc."
+        },
+        {
+          "id": "D1.4",
+          "name": "Investment, funding and resourcing model",
+          "description": "Whether AI has a funding route that survives the pilot stage."
+        },
+        {
+          "id": "D1.5",
+          "name": "Value measurement and benefits realization",
+          "description": "Whether the organization knows what its AI investment produced."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "Governance, Ethics & Risk",
+      "weight": 0.2,
+      "core_question": "Are AI decisions controlled, ethical and defensible?",
+      "sub_dimensions": [
+        {
+          "id": "D2.1",
+          "name": "Governance structure, mandate and decision rights",
+          "description": "Whether a body or role can actually approve, block, or halt an AI system."
+        },
+        {
+          "id": "D2.2",
+          "name": "Policy, standards and lifecycle controls",
+          "description": "Whether written, approved rules govern how AI is built, bought, and used — including generative AI and employee tool use."
+        },
+        {
+          "id": "D2.3",
+          "name": "Ethics framework and human oversight",
+          "description": "Whether fairness, transparency, explainability, contestability, and meaningful human control are operationalized rather than declared."
+        },
+        {
+          "id": "D2.4",
+          "name": "AI risk management and use-case classification",
+          "description": "Whether AI risk is assessed systematically and proportionate to the risk tier of each use case."
+        },
+        {
+          "id": "D2.5",
+          "name": "Regulatory compliance, legal and audit readiness",
+          "description": "Whether the organization knows which obligations apply and can evidence compliance."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "name": "People, Skills & Culture",
+      "weight": 0.2,
+      "core_question": "Can the organization actually use AI?",
+      "sub_dimensions": [
+        {
+          "id": "D3.1",
+          "name": "Workforce AI literacy",
+          "description": "Whether staff who use or are affected by AI understand its capabilities, limits, and the organization's rules."
+        },
+        {
+          "id": "D3.2",
+          "name": "Specialist capability and talent pipeline",
+          "description": "Whether the organization has, and can keep, the technical and governance skills AI requires — including national talent development where that is a policy expectation."
+        },
+        {
+          "id": "D3.3",
+          "name": "Role clarity and accountability",
+          "description": "Whether individuals know what they are accountable for when AI is involved in a decision."
+        },
+        {
+          "id": "D3.4",
+          "name": "Change management and adoption culture",
+          "description": "Whether people are willing and able to adopt AI, and whether concerns are surfaced rather than suppressed."
+        },
+        {
+          "id": "D3.5",
+          "name": "Arabic-language and cultural competence",
+          "description": "Whether AI systems perform acceptably in Arabic and in the local cultural context, where that matters to the use case."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "name": "Data, Technology & Third-Party",
+      "weight": 0.2,
+      "core_question": "Is the data and technology foundation trustworthy?",
+      "sub_dimensions": [
+        {
+          "id": "D4.1",
+          "name": "Data governance, quality and lineage",
+          "description": "Whether data feeding AI is owned, defined, quality-controlled, and traceable."
+        },
+        {
+          "id": "D4.2",
+          "name": "Data protection, privacy, residency and sovereignty",
+          "description": "Whether personal and sensitive data in AI complies with applicable protection law and residency expectations, including cross-border transfer."
+        },
+        {
+          "id": "D4.3",
+          "name": "Platform, infrastructure and architecture",
+          "description": "Whether there is a coherent technical foundation for building and running AI."
+        },
+        {
+          "id": "D4.4",
+          "name": "Security of AI systems",
+          "description": "Whether AI-specific threats are addressed beyond general information security."
+        },
+        {
+          "id": "D4.5",
+          "name": "Third-party, vendor and model supply chain",
+          "description": "Whether externally sourced models, tools, and services are assessed and contractually controlled."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "name": "Operations, Monitoring & Sustainability",
+      "weight": 0.15,
+      "core_question": "Does AI hold up after go-live?",
+      "sub_dimensions": [
+        {
+          "id": "D5.1",
+          "name": "Deployment and release discipline",
+          "description": "Whether AI systems reach production through a controlled, repeatable route."
+        },
+        {
+          "id": "D5.2",
+          "name": "Performance, drift and quality monitoring",
+          "description": "Whether live AI behavior is observed against expectations."
+        },
+        {
+          "id": "D5.3",
+          "name": "Incident management, escalation and redress",
+          "description": "Whether AI failures are detected, escalated, remediated, and — where people are affected — put right."
+        },
+        {
+          "id": "D5.4",
+          "name": "Documentation, logging and evidence retention",
+          "description": "Whether the organization can reconstruct what an AI system did and why."
+        },
+        {
+          "id": "D5.5",
+          "name": "Sustainability — environmental, financial and continuity",
+          "description": "Whether AI operation is viable over time in cost, resource, and continuity terms."
+        }
+      ]
+    }
+  ]
+}

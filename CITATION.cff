@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use the Sigma AI Readiness Model, please cite the paper below."
+title: "Sigma AI Readiness Model"
+version: 1.0.0
+date-released: 2026-12-18
+type: software
+authors:
+  - family-names: Barakat
+    given-names: Samer
+    orcid: "https://orcid.org/0000-0002-1475-9259"
+    affiliation: "Sigma AI Consulting; Applied Science Private University"
+repository-code: "https://github.com/samerbarakat-sigma/sigma-ai-readiness-model"
+url: "https://sigma-ai-consulting.com"
+abstract: >-
+  An open, scored AI readiness and AI governance maturity model for organizations:
+  five weighted dimensions (Strategy & Leadership 25%, Governance, Ethics & Risk 20%,
+  People, Skills & Culture 20%, Data, Technology & Third-Party 20%, Operations,
+  Monitoring & Sustainability 15%), 25 sub-dimensions scored 0-4 across five maturity
+  levels, a reference scoring implementation, and a crosswalk to ISO/IEC 42001,
+  NIST AI RMF, the EU AI Act, OECD and UNESCO.
+keywords:
+  - AI readiness
+  - AI governance
+  - maturity model
+  - responsible AI
+  - ISO/IEC 42001
+  - NIST AI RMF
+  - EU AI Act
+  - Middle East
+  - MENA
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "The Sigma AI Readiness Model: A Circular Flow Framework for Organizational AI Transformation"
+  authors:
+    - family-names: Barakat
+      given-names: Samer
+      orcid: "https://orcid.org/0000-0002-1475-9259"
+  year: 2026
+  doi: "10.2139/ssrn.6265058"
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6265058"
+  publisher:
+    name: SSRN

@@ -1,0 +1,432 @@
+{
+  "model": "Sigma AI Readiness Model",
+  "version": "1.0.0",
+  "note": "Indicative mapping, not a conformity assessment.",
+  "frameworks": {
+    "ISO/IEC 42001 — AI management system": [
+      {
+        "item": "Cl. 4 Context",
+        "sigma": [
+          "D1.1",
+          "D2.5"
+        ],
+        "note": null
+      },
+      {
+        "item": "Cl. 5 Leadership",
+        "sigma": [
+          "D1.2",
+          "D2.2",
+          "D3.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "Cl. 6 Planning",
+        "sigma": [
+          "D1.3",
+          "D2.3",
+          "D2.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Cl. 7 Support",
+        "sigma": [
+          "D1.4",
+          "D3.1",
+          "D3.2",
+          "D5.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Cl. 8 Operation",
+        "sigma": [
+          "D4",
+          "D5.1"
+        ],
+        "note": "D4 (all), D5.1"
+      },
+      {
+        "item": "Cl. 9 Performance evaluation",
+        "sigma": [
+          "D1.5",
+          "D2.5",
+          "D5.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "Cl. 10 Improvement",
+        "sigma": [
+          "D5.3"
+        ],
+        "note": "D5.3; level-4 evidence across all dimensions"
+      },
+      {
+        "item": "A.2 AI policy",
+        "sigma": [
+          "D2.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "A.3 Internal organization",
+        "sigma": [
+          "D2.1",
+          "D3.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "A.4 Resources",
+        "sigma": [
+          "D1.4",
+          "D3.2",
+          "D4.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "A.5 AI system impact assessment",
+        "sigma": [
+          "D2.3",
+          "D2.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "A.6 AI system life cycle",
+        "sigma": [
+          "D4.3",
+          "D5.1",
+          "D5.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "A.7 Data for AI systems",
+        "sigma": [
+          "D4.1",
+          "D4.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "A.8 Information for interested parties",
+        "sigma": [
+          "D2.3",
+          "D5.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "A.9 Use of AI systems",
+        "sigma": [
+          "D2.2",
+          "D3.1"
+        ],
+        "note": null
+      },
+      {
+        "item": "A.10 Third-party relationships",
+        "sigma": [
+          "D4.5"
+        ],
+        "note": null
+      }
+    ],
+    "NIST AI Risk Management Framework": [
+      {
+        "item": "GOVERN",
+        "sigma": [
+          "D1.2",
+          "D2.1",
+          "D2.2",
+          "D2.5",
+          "D3.1",
+          "D3.2",
+          "D3.3",
+          "D3.4",
+          "D4.5"
+        ],
+        "note": null
+      },
+      {
+        "item": "MAP",
+        "sigma": [
+          "D2.3",
+          "D2.4",
+          "D4.1"
+        ],
+        "note": null
+      },
+      {
+        "item": "MEASURE",
+        "sigma": [
+          "D2.3",
+          "D4.4",
+          "D5.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "MANAGE",
+        "sigma": [
+          "D4.5",
+          "D5.1",
+          "D5.3"
+        ],
+        "note": null
+      }
+    ],
+    "EU AI Act": [
+      {
+        "item": "Art. 4 AI literacy",
+        "sigma": [
+          "D3.1"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 5 Prohibited practices",
+        "sigma": [
+          "D2.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 6 and Annex III High-risk classification",
+        "sigma": [
+          "D2.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 9 Risk management system",
+        "sigma": [
+          "D2.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 10 Data and data governance",
+        "sigma": [
+          "D4.1",
+          "D4.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 12 Record-keeping",
+        "sigma": [
+          "D5.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 13 Transparency and information",
+        "sigma": [
+          "D2.3",
+          "D5.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 14 Human oversight",
+        "sigma": [
+          "D2.3",
+          "D3.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 15 Accuracy, robustness and cybersecurity",
+        "sigma": [
+          "D4.4",
+          "D5.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 17 Quality management system",
+        "sigma": [
+          "D1.2",
+          "D5.1"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 19 Automatically generated logs",
+        "sigma": [
+          "D5.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 25 Responsibilities along the value chain",
+        "sigma": [
+          "D4.5"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 26 Deployer obligations",
+        "sigma": [
+          "D2.1",
+          "D3.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 27 Fundamental rights impact assessment",
+        "sigma": [
+          "D2.3",
+          "D2.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Art. 50 Transparency for certain AI systems",
+        "sigma": [
+          "D2.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "Arts. 51–56 General-purpose AI models",
+        "sigma": [
+          "D4.5"
+        ],
+        "note": null
+      },
+      {
+        "item": "Arts. 72–73 Post-market monitoring and serious incidents",
+        "sigma": [
+          "D5.2",
+          "D5.3"
+        ],
+        "note": null
+      }
+    ],
+    "OECD AI Principles": [
+      {
+        "item": "Inclusive growth, sustainable development and well-being",
+        "sigma": [
+          "D1.1",
+          "D5.5"
+        ],
+        "note": null
+      },
+      {
+        "item": "Human rights and democratic values, including fairness and privacy",
+        "sigma": [
+          "D2.3",
+          "D4.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "Transparency and explainability",
+        "sigma": [
+          "D2.3",
+          "D5.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Robustness, security and safety",
+        "sigma": [
+          "D4.4",
+          "D5.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "Accountability",
+        "sigma": [
+          "D2.1",
+          "D3.3",
+          "D5.3"
+        ],
+        "note": null
+      }
+    ],
+    "UNESCO Recommendation on the Ethics of AI": [
+      {
+        "item": "Proportionality and do no harm",
+        "sigma": [
+          "D2.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Safety and security",
+        "sigma": [
+          "D4.4"
+        ],
+        "note": null
+      },
+      {
+        "item": "Fairness and non-discrimination",
+        "sigma": [
+          "D2.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "Sustainability",
+        "sigma": [
+          "D5.5"
+        ],
+        "note": null
+      },
+      {
+        "item": "Right to privacy and data protection",
+        "sigma": [
+          "D4.2"
+        ],
+        "note": null
+      },
+      {
+        "item": "Human oversight and determination",
+        "sigma": [
+          "D2.3",
+          "D3.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "Transparency and explainability",
+        "sigma": [
+          "D2.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "Responsibility and accountability",
+        "sigma": [
+          "D2.1",
+          "D5.3"
+        ],
+        "note": null
+      },
+      {
+        "item": "Awareness and literacy",
+        "sigma": [
+          "D3.1"
+        ],
+        "note": null
+      },
+      {
+        "item": "Multi-stakeholder and adaptive governance",
+        "sigma": [
+          "D2.1",
+          "D3.4"
+        ],
+        "note": null
+      }
+    ]
+  }
+}
