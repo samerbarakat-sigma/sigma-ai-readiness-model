@@ -1,0 +1,41 @@
+{
+  "title": "Sigma AI Readiness Model",
+  "upload_type": "software",
+  "description": "An open, scored AI readiness and AI governance maturity model for organizations, developed by Prof. Samer Barakat (Sigma AI Consulting). Five weighted dimensions and 25 sub-dimensions scored 0-4 across five maturity levels (Absent, Foundational, Developing, Established, Leading), a reference scoring implementation that produces a weighted score, maturity band, 0-100 Readiness Index and ranked gaps, and a crosswalk to ISO/IEC 42001, NIST AI RMF, the EU AI Act, the OECD AI Principles and the UNESCO Recommendation on the Ethics of AI. Website: https://sigma-ai-consulting.com",
+  "creators": [
+    {
+      "name": "Barakat, Samer",
+      "orcid": "0000-0002-1475-9259",
+      "affiliation": "Sigma AI Consulting; Applied Science Private University"
+    }
+  ],
+  "keywords": [
+    "AI readiness",
+    "AI governance",
+    "maturity model",
+    "responsible AI",
+    "ISO/IEC 42001",
+    "NIST AI RMF",
+    "EU AI Act",
+    "Middle East",
+    "MENA"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.2139/ssrn.6265058",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.21959838",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://sigma-ai-consulting.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
